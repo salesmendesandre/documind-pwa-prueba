@@ -41,7 +41,7 @@ Para simular GitHub Pages en local: `BASE_PATH=/documind/ npm run build` y `BASE
 
 El workflow está pensado para un repositorio cuya raíz sea este proyecto. Sube el proyecto a un repositorio nuevo y, en GitHub:
 1. **Settings → Pages → Build and deployment → Source**: «GitHub Actions».
-2. **Settings → Secrets and variables → Actions → Variables**: crea `VITE_API_URL` con la URL pública (HTTPS) de tu API.
+2. **Settings → Secrets and variables → Actions → Variables**: crea `VITE_API_URL` con la URL del backend compartido del curso: `https://documind.salesmendes.com/api`.
 3. Haz *push* a `main`. La aplicación queda en `https://<usuario>.github.io/<repositorio>/`.
 
-Recuerda añadir `https://<usuario>.github.io` al `CORS_ORIGIN` del backend desplegado.
+El backend compartido ya tiene HTTPS y admite cualquier `https://<usuario>.github.io`. Crea tu propio usuario con `POST /api/auth/register` desde `https://documind.salesmendes.com/api/docs`, sin usar datos reales: lo que crees lo verán los demás y la base de datos se puede reiniciar.

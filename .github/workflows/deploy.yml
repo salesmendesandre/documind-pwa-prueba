@@ -4,7 +4,7 @@
 # Antes del primer despliegue, en GitHub:
 #   1. Settings → Pages → Build and deployment → Source: «GitHub Actions».
 #   2. Settings → Secrets and variables → Actions → pestaña Variables → New repository variable:
-#      VITE_API_URL = URL pública (HTTPS) de tu API, p. ej. https://documind-api.onrender.com/api
+#      VITE_API_URL = https://documind.salesmendes.com/api (el backend compartido del curso)
 name: Desplegar en GitHub Pages
 
 on:
